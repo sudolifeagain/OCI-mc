@@ -1,2 +1,2 @@
-ansible-core==2.21.5
-cryptography==50.0.2
+ansible-core==2.22.1
+cryptography==51.0.0
